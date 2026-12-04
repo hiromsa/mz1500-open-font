@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Local Web Font Editor server for MZ-1500 Open Monitor (4 KB FONT.ROM).
+Local Web Font Editor server for MZ-1500 Open Font (4 KB FONT.ROM).
 Uses only Python standard library modules; opens in the user's browser.
 """
 
@@ -151,7 +151,7 @@ class FontEditorHandler(BaseHTTPRequestHandler):
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="MZ-1500 Open Monitor Font Editor")
+    parser = argparse.ArgumentParser(description="MZ-1500 Open Font Editor")
     parser.add_argument("--port", type=int, default=0, help="Port to bind (default: ephemeral free port)")
     parser.add_argument("--no-browser", action="store_true", help="Do not open web browser automatically")
     args = parser.parse_args()

@@ -1,4 +1,4 @@
-# MZ-1500 Open Monitor Font Editor
+# MZ-1500 Open Font Editor
 
 4 KB `FONT.ROM`（512 グリフ＝Page 0 CG-I / Page 1 CG-II × 各 8×8 ドット）を、自作 ROM と任意の比較用 ROM を左右に並べて見比べながら編集できる開発者向けWebフォントエディタです。
 

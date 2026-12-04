@@ -1,0 +1,9 @@
+# ビルド・キャッシュ生成物
+__pycache__/
+*.pyc
+*.tmp
+
+# 純正ROMイメージ（クリーンルーム方針のため絶対にコミットしない）
+romsample/
+roms_genuine/
+/FONT.ROM
