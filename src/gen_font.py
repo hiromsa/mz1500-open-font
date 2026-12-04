@@ -592,7 +592,9 @@ def build_font_rom() -> bytearray:
 
 
 def main() -> None:
-    out_path = Path(__file__).resolve().parent / "FONT.ROM"
+    out_dir = Path(__file__).resolve().parent.parent / "roms"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out_path = out_dir / "FONT.ROM"
     data = build_font_rom()
     out_path.write_bytes(data)
     print(f"Generated clean-room {out_path} ({len(data)} bytes)")
